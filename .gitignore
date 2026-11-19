@@ -1,0 +1,14 @@
+# Foundry build artifacts & dependencies
+cache/
+out/
+broadcast/
+lib/
+
+# Local secrets (Pinata JWT)
+frontend/config.js
+.env
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.log
